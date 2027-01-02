@@ -29,3 +29,12 @@ Live Web Studio (.md export): https://kai6iu-pro-apps.pages.dev/url-to-markdown-
   }
 }
 ```
+
+## Verified on Glama & MCP Inspector
+
+[![url-to-markdown-rag-mcp MCP connector](https://glama.ai/mcp/connectors/io.github.Kai6Iu/url-to-markdown-rag-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Kai6Iu/url-to-markdown-rag-mcp)
+
+Try this server directly on [Glama MCP Connector](https://glama.ai/mcp/connectors/io.github.Kai6Iu/url-to-markdown-rag-mcp) to:
+- browse all available tools and check the live quality score
+- test the server online using [MCP Inspector](https://glama.ai/mcp/inspector)
+- **Glama Server Listing**: [View on Glama](https://glama.ai/mcp/servers/Kai6Iu/url-to-markdown-rag-mcp)
